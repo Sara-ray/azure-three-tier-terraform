@@ -48,6 +48,10 @@ resource "azurerm_linux_virtual_machine" "web" {
     sku       = "22_04-lts-gen2"
     version   = "latest"
   }
+
+  lifecycle {
+    ignore_changes = [custom_data]
+  }
 }
 
 output "web_public_ip" {
