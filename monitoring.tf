@@ -15,6 +15,12 @@ resource "azurerm_monitor_action_group" "main" {
     name          = "sara"
     email_address = "saraapurohit@gmail.com"
   }
+
+  webhook_receiver {
+    name                    = "aiops-function"
+    service_uri             = var.function_webhook_url
+    use_common_alert_schema = true
+  }
 }
 
 resource "azurerm_monitor_metric_alert" "web_cpu" {

@@ -12,3 +12,7 @@ variable "slack_webhook_url" {
   type      = string
   sensitive = true
 }
+variable "function_webhook_url" {
+  type      = string
+  sensitive = true
+}
