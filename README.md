@@ -48,6 +48,20 @@ The pipeline logs into Azure with a service principal. All credentials are store
 4. The Function sends the alert details to Azure OpenAI and asks for a short summary: what happened, the likely cause, what to check first.
 5. The summary is posted to a Slack channel.
 
+## Screenshots
+
+**AI alert summary in Slack**
+![Slack AI summary](images/slack-summary.png)
+
+**Pipeline run: format, validate, plan, apply**
+![Green pipeline](images/pipeline-green.png)
+
+**Web tier live**
+![Web page](images/web-page.png)
+
+**Azure resources**
+![Resource group](images/resource-group.png)
+
 ## Project structure
 
 ```
